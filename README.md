@@ -123,7 +123,7 @@ README.md             - this
 
 ---
 
-![Just a proof picture if forgot to add fuck u]([image-url](https://media.discordapp.net/attachments/1460951389659205655/1474591130564952228/image.png?ex=699a6782&is=69991602&hm=9d37b5a282800317f86d60b9c74b76b4892834eab684c9e758ee65e2bbd6feb9&=&format=webp&quality=lossless&width=1536&height=864))
+![Just a proof picture if forgot to add fuck u](https://media.discordapp.net/attachments/1460951389659205655/1474591130564952228/image.png?ex=699a6782&is=69991602&hm=9d37b5a282800317f86d60b9c74b76b4892834eab684c9e758ee65e2bbd6feb9&=&format=webp&quality=lossless&width=1536&height=864)
 
 ## disclaimer
 
