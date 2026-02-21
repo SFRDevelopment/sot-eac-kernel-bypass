@@ -1,0 +1,6 @@
+LIBRARY ntoskrnl.exe
+EXPORTS
+    KeInitializeApc
+    KeInsertQueueApc
+    KeAlertThread
+    PsGetNextProcessThread
